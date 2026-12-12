@@ -1,0 +1,20 @@
+
+# RStudio temporary files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# R workspace backups
+*.RData
+*.rda
+
+# Raw Excel data (review before sharing)
+data/raw/*.xlsx
+
+# Package libraries
+renv/library/
+
+# Operating system files
+.DS_Store
+Thumbs.db

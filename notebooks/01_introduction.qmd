@@ -1,0 +1,244 @@
+---
+title: "Zambia Exchange Rate Volatility Analysis"
+author: "Gift Nyirenda"
+format: html
+editor: visual
+---
+
+# 1. Introduction
+
+Exchange rate movements play an important role in the economic performance of countries, particularly those that depend on international trade and foreign currency transactions.
+
+In Zambia, the exchange rate between the Zambian Kwacha (ZMW) and the United States Dollar (USD) is an important economic indicator. Changes in this exchange rate can influence import costs, export earnings, inflationary pressures, investment decisions and business planning.
+
+This research investigates the behaviour and volatility of the Zambian Kwacha against the United States Dollar using time-series econometric techniques.
+
+# 2. Background of the study
+
+Exchange rate volatility is an important subject in international finance and macroeconomic analysis. It describes the degree to which an exchange rate fluctuates over time and reflects the uncertainty associated with movements in the value of one currency relative to another. Such fluctuations can have significant implications for international trade, investment, inflation and overall economic stability.
+
+Zambia's economy is exposed to exchange rate movements through its dependence on international trade, imports of essential goods, external financing and copper exports. Changes in the value of the Zambian Kwacha against major international currencies, particularly the United States Dollar, can influence domestic economic conditions and the financial decisions of businesses and households.
+
+From a statistical perspective, exchange rate data are particularly interesting because their fluctuations may not occur at a constant rate. Financial time series often exhibit volatility clustering, meaning that periods of large price or exchange rate movements tend to be followed by other periods of large movements, while relatively stable periods tend to persist.
+
+Econometric models such as ARCH and GARCH provide a framework for investigating these characteristics. They allow researchers to examine how past shocks influence current volatility and how persistent volatility is over time. This study therefore applies time-series statistical techniques to investigate the behaviour and dynamics of exchange rate volatility in Zambia.
+
+# 3. Statement of the problem
+
+Exchange rate fluctuations present challenges for economic planning, international trade and financial decision-making. In Zambia, movements in the exchange rate between the Zambian Kwacha and the United States Dollar can affect the cost of imported goods, business operating expenses, investment decisions and the general economic environment. However, examining exchange rate movements alone does not fully explain the uncertainty associated with their fluctuations.
+
+A major concern in exchange rate analysis is volatility, which measures the degree of uncertainty and variation in exchange rate movements over time. Understanding whether volatility is persistent, whether large fluctuations occur in clusters and how previous exchange rate shocks influence subsequent movements requires appropriate statistical and econometric techniques.
+
+Although exchange rate movements can be examined using descriptive statistics and graphical methods, these approaches alone may not adequately capture the time-varying nature of volatility. Models such as Generalised Autoregressive Conditional Heteroskedasticity (GARCH) provide a framework for investigating these characteristics.
+
+This study therefore seeks to investigate the behaviour, persistence and statistical characteristics of USD/ZMW exchange rate volatility using time-series econometric methods. It will also evaluate the suitability of selected GARCH-family models for explaining and forecasting exchange rate volatility in Zambia.
+
+# 4. Research Objectives
+
+## **4.1 General Objective**
+
+To analyse the behaviour, characteristics and persistence of exchange rate volatility in Zambia using time-series econometric techniques, with particular emphasis on the USD/ZMW exchange rate.
+
+### **4.2 Specific Objectives**
+
+The specific objectives of the study are:
+
+1\. To examine the historical trends and movements of the Zambian Kwacha against the United States Dollar.
+
+2\. To calculate and analyse logarithmic returns of the USD/ZMW exchange rate.
+
+3\. To investigate the statistical properties and distributional characteristics of exchange rate returns.
+
+4\. To test for the presence of volatility clustering and autoregressive conditional heteroskedasticity (ARCH effects) in the exchange rate returns.
+
+5\. To estimate and compare selected GARCH-family models in explaining the dynamics and persistence of exchange rate volatility.
+
+6\. To evaluate the forecasting performance of the selected volatility models in predicting future exchange rate volatility.
+
+# **5. Research Questions**
+
+1\. What are the historical trends and patterns of the USD/ZMW exchange rate over the selected study period?
+
+2\. What are the statistical properties and distributional characteristics of USD/ZMW exchange rate returns?
+
+3\. Is there evidence of volatility clustering and autoregressive conditional heteroskedasticity (ARCH effects) in Zambia's exchange rate returns?
+
+4\. How persistent are exchange rate volatility shocks in Zambia?
+
+5\. Which GARCH-family model provides the best representation of USD/ZMW exchange rate volatility?
+
+6\. How accurately can selected GARCH-family models forecast future exchange rate volatility?
+
+# Scope of the study
+
+This study focuses on the analysis of exchange rate volatility in Zambia, with particular emphasis on the exchange rate between the Zambian Kwacha (ZMW) and the United States Dollar (USD). The investigation will examine historical exchange rate movements to understand the behaviour, magnitude and persistence of fluctuations over time.
+
+The proposed study period is January 2016 to December 2026, depending on the availability, consistency and completeness of historical exchange rate observations. Daily exchange rate data will be preferred because they provide a greater number of observations for examining short-term fluctuations and estimating volatility models.
+
+The study will primarily employ quantitative research methods, including descriptive statistics, logarithmic return calculations, graphical analysis, stationarity testing and tests for autoregressive conditional heteroskedasticity. Furthermore, ARCH and GARCH-family models, including GARCH, EGARCH and GJR-GARCH, will be considered to investigate volatility dynamics and evaluate forecasting performance.
+
+The investigation will concentrate on the statistical behaviour of the USD/ZMW exchange rate rather than attempting to explain every economic factor influencing its movements. Macroeconomic variables such as inflation, copper prices and monetary policy rates may be considered in supplementary analysis, subject to data availability.
+
+The findings will be based on the selected data period, exchange rate series and econometric methods. Consequently, conclusions will be interpreted within the boundaries of the available observations and the assumptions underlying the statistical models.
+
+## **7. Mathematical Foundations**
+
+### **7.1 Exchange Rate Definition and Logarithmic Returns**
+
+Let \\(S_t\\) represent the exchange rate at time \\(t\\), expressed as the number of Zambian Kwacha required to purchase one United States Dollar (USD). An increase in \\(S_t\\) indicates a depreciation of the Kwacha, while a decrease indicates an appreciation.
+
+To investigate exchange rate movements, the study will calculate logarithmic returns rather than relying exclusively on exchange rate levels. The logarithmic return is defined as: $$
+r_t = 100\ln\left(\frac{S_t}{S_{t-1}}\right)
+$$
+
+where \\(r_t\\) represents the percentage logarithmic return at time \\(t\\), \\(S_t\\) is the current exchange rate, and \\(S\_{t-1}\\) is the exchange rate in the preceding period.
+
+Positive returns indicate depreciation of the Kwacha against the US Dollar, whereas negative returns indicate appreciation. Logarithmic returns are useful in financial time-series analysis because they provide a consistent measure of changes over time and are suitable for volatility modelling.
+
+### **7.2 The Mean Equation**
+
+The return series can be represented using a mean equation:
+
+$$
+r_t = \mu + \varepsilon_t
+$$
+
+where \\(\\mu\\) represents the average return and \\(\\varepsilon_t\\) represents the error term.
+
+The error term can further be expressed as:
+
+$$
+\varepsilon_t = \sigma_t z_t
+$$
+
+where \\(\\sigma_t\\) represents the conditional standard deviation and \\(z_t\\) is a standardised random variable with mean zero and variance one.
+
+This representation allows the variability of exchange rate returns to change over time rather than assuming that the variance remains constant.
+
+### **7.3 Conditional Variance and Volatility**
+
+The conditional variance measures the expected squared deviation of returns from their conditional mean, given information available from previous periods. It is expressed as:
+
+$$
+\sigma_t^2 = \operatorname{Var}(\varepsilon_t \mid \mathcal{F}_{t-1})
+$$
+
+where \\(\\mathcal{F}\_{t-1}\\) represents the information available up to the previous period.
+
+Volatility is measured using the conditional standard deviation, \\(\\sigma_t\\). Higher values indicate greater uncertainty and larger expected fluctuations in the exchange rate returns.
+
+### **7.4 The ARCH Model**
+
+The Autoregressive Conditional Heteroskedasticity (ARCH) model, introduced by Engle (1982), provides a framework for modelling changing conditional variance.
+
+An ARCH(\\(q\\)) model is expressed as:
+
+$$
+\sigma_t^2 = \omega + \sum_{i=1}^{q}\alpha_i\varepsilon_{t-i}^2
+$$
+
+where:
+
+- $\omega$ is a constant term.
+
+- $\alpha_i$ measures the influence of past squared shocks.
+
+- $q$ represents the number of lagged squared errors included in the model.
+
+The ARCH framework captures the possibility that large exchange rate shocks may be followed by periods of increased volatility.
+
+### **7.5 The GARCH(1,1) Model**
+
+The Generalised Autoregressive Conditional Heteroskedasticity (GARCH) model extends the ARCH framework by incorporating both past squared shocks and past conditional variances.
+
+The GARCH(1,1) model is specified as:
+
+$$
+\sigma_t^2 = \omega + \alpha_1\varepsilon_{t-1}^2 + \beta_1\sigma_{t-1}^2
+$$
+
+where \\(\\omega\\) represents the constant term, \\(\\alpha_1\\) measures the effect of previous shocks, and \\(\\beta_1\\) measures the influence of previous volatility.
+
+The sum \\(\\alpha_1+\\beta_1\\) is commonly used to assess volatility persistence. A value close to one indicates that the effects of volatility shocks may persist for a relatively long period. Under the standard GARCH(1,1) assumptions, a sum below one is associated with finite long-run variance.
+
+### **7.6 Asymmetric GARCH Models**
+
+Traditional GARCH models assume that positive and negative shocks of equal magnitude have the same effect on conditional volatility. However, exchange rate markets may respond differently to positive and negative movements.
+
+To investigate possible asymmetry, this study will also consider two extensions: the Exponential GARCH (EGARCH) model and the Glosten-Jagannathan-Runkle GARCH (GJR-GARCH) model.
+
+The EGARCH model captures asymmetric volatility effects through a logarithmic specification of conditional variance. The GJR-GARCH model introduces an additional term to allow negative shocks to have a different impact on volatility from positive shocks.
+
+These models will be considered alongside the standard GARCH model, subject to their suitability for the available exchange rate data.
+
+### **7.7 Model Estimation and Evaluation**
+
+The selected volatility models will be estimated using appropriate statistical procedures, primarily maximum likelihood estimation. Model performance will be assessed using information criteria such as the Akaike Information Criterion (AIC) and Bayesian Information Criterion (BIC).
+
+Diagnostic tests will also be conducted to examine whether the fitted models adequately capture the volatility patterns in the return series. Where appropriate, out-of-sample forecasting will be used to compare the predictive performance of the selected models.
+
+## **8. Research Methodology**
+
+### **8.1 Research Design**
+
+This study will adopt a quantitative research design based on time-series econometric analysis. The approach is appropriate because the investigation focuses on measuring exchange rate movements, examining volatility patterns and modelling the behaviour of the Zambian Kwacha against the United States Dollar.
+
+The study will use historical secondary data to investigate the statistical properties of exchange rate returns and the persistence of volatility over time. Statistical and econometric techniques will be applied to identify patterns, test hypotheses and estimate models capable of explaining conditional volatility.
+
+The analysis will primarily focus on the USD/ZMW exchange rate, using historical observations over the selected study period. The research will employ R statistical software for data management, statistical analysis, econometric modelling, visualisation and forecasting.
+
+### **8.2 Data Sources and Collection**
+
+The study will rely on secondary exchange rate data obtained from credible and verifiable sources. The Bank of Zambia will be considered a primary source because it publishes official exchange rate information.
+
+Additional sources may be considered where necessary to obtain a sufficiently long and consistent historical series. However, the selected data must have a clearly defined exchange rate measure, observation frequency and reporting methodology.
+
+Daily observations will be preferred where available and sufficiently consistent. The study period will begin in January 2016 and extend to the latest complete observation available at the time of data collection.
+
+The collected dataset will contain, at minimum, the observation date and the corresponding USD/ZMW exchange rate.
+
+### **8.3 Data Preparation and Cleaning**
+
+Before conducting econometric analysis, the collected data will undergo a systematic cleaning and preparation process. This will involve checking for missing observations, duplicate dates, inconsistent date formats and invalid exchange rate values.
+
+The observations will be arranged chronologically to ensure that the time-series structure is maintained. Missing values and unusual observations will be investigated carefully rather than automatically removed or replaced.
+
+The exchange rate series will subsequently be transformed into logarithmic returns to facilitate the examination of short-term movements and volatility characteristics.
+
+### **8.4 Statistical Analysis**
+
+The initial analysis will involve descriptive statistics and graphical techniques to understand the characteristics of the exchange rate series.
+
+Measures such as the mean, median, standard deviation, minimum, maximum, skewness and kurtosis will be calculated. Time-series plots, return plots and histograms will also be produced to examine trends, distributional characteristics and possible volatility clustering.
+
+These preliminary investigations will provide an understanding of the dataset before more advanced econometric models are estimated.
+
+### **8.5 Stationarity and Diagnostic Testing**
+
+Stationarity testing will be conducted to determine the statistical properties of the exchange rate series and its logarithmic returns.
+
+The Augmented Dickey-Fuller (ADF) test will be employed to investigate the presence of a unit root. The null hypothesis of this test is that the series contains a unit root.
+
+Additional diagnostic procedures will include the examination of autocorrelation and partial autocorrelation functions. The ARCH-LM test will be used to investigate whether conditional heteroskedasticity is present in the return series.
+
+The results of these tests will guide the selection and specification of appropriate volatility models.
+
+### **8.6 Volatility Modelling**
+
+The study will employ ARCH and GARCH-family models to investigate the conditional variance of exchange rate returns.
+
+The standard GARCH(1,1) model will serve as the initial benchmark. Its performance will be compared with selected asymmetric specifications, particularly EGARCH and GJR-GARCH.
+
+The models will be estimated using maximum likelihood methods. Appropriate error distributions, including the normal and Student's t-distributions, may be considered to account for possible heavy tails in financial return data.
+
+Model adequacy will be assessed through residual diagnostics and information criteria.
+
+### **8.7 Forecasting and Model Evaluation**
+
+The final stage will involve evaluating the forecasting performance of the estimated volatility models.
+
+The available observations will be divided into estimation and evaluation periods to facilitate out-of-sample forecasting. Forecast accuracy will be assessed using suitable statistical measures, including Mean Squared Error (MSE) and Mean Absolute Error (MAE), where appropriate for the chosen volatility proxy.
+
+The Akaike Information Criterion (AIC), Bayesian Information Criterion (BIC) and diagnostic results will also contribute to model comparison.
+
+The best-performing model will be identified based on its statistical adequacy and forecasting performance rather than relying on a single selection criterion.
